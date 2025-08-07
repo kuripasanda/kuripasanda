@@ -1,16 +1,18 @@
-## Hi there 👋
+# Welcome to My GitHub Profile! 👋
+基本的に組織のプライベートリポジトリでコード書いてるので、あまり公開できるものがありません...
 
-<!--
-**kuripasanda/kuripasanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 💻 Minecraft Java Plugin Developer
+- 🌱 Learning Kotlin and Paper/Folia
 
-Here are some ideas to get you started:
+## 🔗 Links
+[![Discord](https://img.shields.io/badge/%40kuripasanda-4c4c4c?logo=discord&logoColor=ffffff&label=Discord&labelColor=7289da
+)]()  
+[![Twitter](https://img.shields.io/badge/%40kuripachanda-4c4c4c?logo=X&logoColor=ffffff&label=Follow&labelColor=gray
+)](https://x.com/kuripachanda)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+![Kotlin](https://img.shields.io/badge/-Kotlin!!-7F52FF?logo=kotlin&logoColor=black)
+
+## 📊 GitHub Stats
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=kuripasanda&show_icons=true&theme=radical)
