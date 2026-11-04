@@ -15,4 +15,5 @@
 ![Kotlin](https://img.shields.io/badge/-Kotlin!!-7F52FF?logo=kotlin&logoColor=black)
 
 ## 📊 GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=kuripasanda&show_icons=true&theme=radical)
+<img src="https://github-readme-stats.vercel.app/api?username=kuripasanda&show_icons=true&theme=tokyonight&count_private=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kuripasanda&layout=compact&theme=tokyonight" />
